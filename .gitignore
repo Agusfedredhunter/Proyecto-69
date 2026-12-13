@@ -1,0 +1,32 @@
+# Private environment files. Keep the documented, secret-free sample tracked.
+.env
+.env.*
+!.env.example
+
+# Local signing material and generated logs.
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+node_modules/
+dist/
+web-dist/
+coverage/
+.tmp/
+.vite/
+playwright-report/
+test-results/
+uploads/*
+!uploads/.gitkeep
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
